@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Gulf Accounting Partners</title>
+<meta name="description" content="Book a free consultation with Gulf Accounting Partners">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+
+<header>
+  <div class="nav wrap">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="3" y="3" width="18" height="18" rx="1" stroke="#A6751E" stroke-width="1.6"/>
+        <path d="M7 9h10M7 13h6" stroke="#2B2318" stroke-width="1.6" stroke-linecap="round"/>
+        <path d="M7 17l2 2 4-4" stroke="#52693F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Gulf Accounting Partners
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <a class="nav-cta" href="contact.html">Book a Consultation</a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <span class="kicker-eyebrow mono">GET IN TOUCH</span>
+    <h1>Let's look at your books together.</h1>
+    <p>Free 20-minute consultation. Bring your last three months of statements and we'll tell you exactly where things stand.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap contact-grid">
+    <div>
+      <span class="kicker">SEND A MESSAGE</span>
+      <h2 style="margin-bottom:24px;">Tell us about your business</h2>
+      <!--
+        NOTE: This form uses Formspree — a free service that works on
+        ANY host (Netlify, GitHub Pages, or anywhere else), unlike
+        Netlify Forms which only worked on Netlify.
+        Endpoint is already wired up below (formspree.io/f/xvzeoale).
+        Formspree emails you every submission automatically — check
+        the inbox tied to the account that created this form.
+      -->
+      <form
+        class="form"
+        id="contact-form"
+        action="https://formspree.io/f/xvzeoale"
+        method="POST"
+      >
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label for="business">Business type</label>
+          <input type="text" id="business" name="business" placeholder="e.g. Retail, consulting, restaurant">
+        </div>
+        <div>
+          <label for="message">What's going on with your books right now?</label>
+          <textarea id="message" name="message" required></textarea>
+        </div>
+        <div>
+          <button type="submit" class="btn btn-primary">Request a Consultation</button>
+        </div>
+        <p class="form-note" id="form-status">We reply within one business day.</p>
+      </form>
+    </div>
+
+    <div style="display:flex; flex-direction:column; gap:28px;">
+      <div>
+        <span class="kicker">OFFICE HOURS</span>
+        <table class="hours-table">
+          <tr><td>Sunday</td><td>9:00 – 18:00</td></tr>
+          <tr><td>Monday</td><td>9:00 – 18:00</td></tr>
+          <tr class="today"><td>Tuesday</td><td>9:00 – 18:00</td></tr>
+          <tr><td>Wednesday</td><td>9:00 – 18:00</td></tr>
+          <tr><td>Thursday</td><td>9:00 – 18:00</td></tr>
+          <tr><td>Friday</td><td>Closed</td></tr>
+          <tr><td>Saturday</td><td>9:00 – 18:00</td></tr>
+        </table>
+        <div class="contact-block">
+          <p style="margin:0 0 4px; font-size:13px; color:var(--sage); text-transform:uppercase; letter-spacing:0.06em;">Contact Person</p>
+          <p style="margin:0 0 12px; font-size:15px; font-family:'Lora', serif;">Burhan Niyaz Ahmad</p>
+          <a href="tel:+966531927467">+966 53 192 7467</a>
+          <a href="mailto:hello@gulfaccountingpartners.example">hello@gulfaccountingpartners.example</a>
+        </div>
+      </div>
+
+      <div class="map-card">
+        <div>
+          <svg class="map-mark" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="9" r="2.4" stroke="currentColor" stroke-width="1.6"/></svg>
+          <address>
+            Ahmad Ibn Maysar Street<br>
+            Al Qurtubah District<br>
+            Riyadh, Kingdom of Saudi Arabia
+          </address>
+        </div>
+        <a class="btn btn-ghost" href="#" style="align-self:flex-start;">Get Directions</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <p>&copy; <span id="year"></span> Gulf Accounting Partners. All rights reserved.</p>
+    <ul class="foot-links">
+      <li><a href="services.html">Services</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>
